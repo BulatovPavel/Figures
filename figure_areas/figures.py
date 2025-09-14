@@ -32,7 +32,7 @@ class Triangle(Figure):
         if (ab + bc <= ac or
             bc + ac <= ab or
             ab + ac <= bc):
-            raise ValueError('Sum of 2 any sides must be greater than the 3rd one')
+            raise ValueError('Sum of 2 any sides must be greater then the 3rd one')
 
         self.ab = ab
         self.bc = bc
